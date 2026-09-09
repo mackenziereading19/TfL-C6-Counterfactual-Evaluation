@@ -1,0 +1,127 @@
+SiteID,Location,Wave,Period,PrivateCycles,CycleHireBikes,TotalCycles,RawRows,SurveyDateCount,TimeIntervalCount,DirectionCount
+ML0049,Farringdon Street,2014 Q1 (Jan-Mar),clean_pre,4669,364,5033,256,2,64,2
+ML0049,Farringdon Street,2014 Q2 spring (Apr-Jun),clean_pre,4215,492,4707,256,1,64,2
+ML0049,Farringdon Street,2014 Q3 (Jul-Sep),clean_pre,5368,552,5920,256,2,64,2
+ML0049,Farringdon Street,2014 Q4 autumn (Oct-Dec),clean_pre,5985,544,6529,256,3,64,2
+ML0049,Farringdon Street,2015 Q1 (Jan-Mar),clean_pre,5373,400,5773,256,2,64,2
+ML0049,Farringdon Street,2015 Q2 spring (Apr-Jun),clean_pre,6290,452,6742,256,2,64,2
+ML0049,Farringdon Street,2015 Q3 (Jul-Sep),clean_pre,6497,656,7153,256,2,64,2
+ML0049,Farringdon Street,2015 Q4 autumn (Oct-Dec),clean_pre,5796,541,6337,256,4,64,2
+ML0049,Farringdon Street,2016 Q1 (Jan-Mar),clean_pre,5313,436,5749,256,2,64,2
+ML0049,Farringdon Street,2016 Q2 spring (Apr-Jun),clean_pre,5948,573,6521,256,4,64,2
+ML0049,Farringdon Street,2016 Q3 (Jul-Sep),clean_pre,8008,850,8858,256,4,64,2
+ML0049,Farringdon Street,2016 Q4 autumn (Oct-Dec),clean_pre,6917,648,7565,256,4,64,2
+ML0049,Farringdon Street,2017 Q1 (Jan-Mar),clean_pre,6148,505,6653,256,3,64,2
+ML0049,Farringdon Street,2017 Q2 spring (Apr-Jun),clean_pre,7655,647,8302,256,4,64,2
+ML0049,Farringdon Street,2017 Q3 (Jul-Sep),clean_pre,7110,657,7767,256,5,64,2
+ML0049,Farringdon Street,2017 Q4 autumn (Oct-Dec),clean_pre,8279,859,9138,256,5,64,2
+ML0049,Farringdon Street,2019 Q1 (Jan-Mar),primary_post,6591,700,7291,256,2,64,2
+ML0049,Farringdon Street,2019 Q2 spring (Apr-Jun),primary_post,5956,730,6686,256,3,64,2
+ML0049,Farringdon Street,2019 Q3 (Jul-Sep),primary_post,6963,974,7937,256,2,64,2
+ML0049,Farringdon Street,2019 Q4 autumn (Oct-Dec),primary_post,6806,673,7479,256,4,64,2
+ML0066,Farringdon Road (near station),2014 Q1 (Jan-Mar),clean_pre,3138,181,3319,256,1,64,2
+ML0066,Farringdon Road (near station),2014 Q2 spring (Apr-Jun),clean_pre,4646,356,5002,256,3,64,2
+ML0066,Farringdon Road (near station),2014 Q3 (Jul-Sep),clean_pre,3282,287,3569,256,2,64,2
+ML0066,Farringdon Road (near station),2014 Q4 autumn (Oct-Dec),clean_pre,2797,221,3018,256,4,64,2
+ML0066,Farringdon Road (near station),2015 Q1 (Jan-Mar),clean_pre,2656,200,2856,256,4,64,2
+ML0066,Farringdon Road (near station),2015 Q2 spring (Apr-Jun),clean_pre,3414,232,3646,256,2,64,2
+ML0066,Farringdon Road (near station),2015 Q3 (Jul-Sep),clean_pre,3056,169,3225,256,2,64,2
+ML0066,Farringdon Road (near station),2015 Q4 autumn (Oct-Dec),clean_pre,3734,264,3998,256,3,64,2
+ML0066,Farringdon Road (near station),2016 Q1 (Jan-Mar),clean_pre,3365,239,3604,256,4,64,2
+ML0066,Farringdon Road (near station),2016 Q2 spring (Apr-Jun),clean_pre,5065,416,5481,256,4,64,2
+ML0066,Farringdon Road (near station),2016 Q3 (Jul-Sep),clean_pre,4032,303,4335,256,2,64,2
+ML0066,Farringdon Road (near station),2016 Q4 autumn (Oct-Dec),clean_pre,4649,341,4990,256,5,64,2
+ML0066,Farringdon Road (near station),2017 Q1 (Jan-Mar),clean_pre,3656,318,3974,256,4,64,2
+ML0066,Farringdon Road (near station),2017 Q2 spring (Apr-Jun),clean_pre,3788,259,4047,256,4,64,2
+ML0066,Farringdon Road (near station),2017 Q3 (Jul-Sep),clean_pre,4030,307,4337,256,3,64,2
+ML0066,Farringdon Road (near station),2017 Q4 autumn (Oct-Dec),clean_pre,4167,337,4504,256,2,64,2
+ML0066,Farringdon Road (near station),2019 Q1 (Jan-Mar),primary_post,3160,269,3429,256,4,64,2
+ML0066,Farringdon Road (near station),2019 Q2 spring (Apr-Jun),primary_post,5191,380,5571,256,2,64,2
+ML0066,Farringdon Road (near station),2019 Q3 (Jul-Sep),primary_post,5574,426,6000,256,2,64,2
+ML0066,Farringdon Road (near station),2019 Q4 autumn (Oct-Dec),primary_post,4136,370,4506,256,4,64,2
+ML0073,Gray's Inn Road (north),2014 Q1 (Jan-Mar),clean_pre,949,174,1123,256,2,64,2
+ML0073,Gray's Inn Road (north),2014 Q2 spring (Apr-Jun),clean_pre,1770,296,2066,256,5,64,2
+ML0073,Gray's Inn Road (north),2014 Q3 (Jul-Sep),clean_pre,1959,356,2315,256,1,64,2
+ML0073,Gray's Inn Road (north),2014 Q4 autumn (Oct-Dec),clean_pre,1548,273,1821,256,2,64,2
+ML0073,Gray's Inn Road (north),2015 Q1 (Jan-Mar),clean_pre,1330,240,1570,256,5,64,2
+ML0073,Gray's Inn Road (north),2015 Q2 spring (Apr-Jun),clean_pre,1994,374,2368,256,3,64,2
+ML0073,Gray's Inn Road (north),2015 Q3 (Jul-Sep),clean_pre,1628,299,1927,256,3,64,2
+ML0073,Gray's Inn Road (north),2015 Q4 autumn (Oct-Dec),clean_pre,1509,243,1752,256,2,64,2
+ML0073,Gray's Inn Road (north),2016 Q1 (Jan-Mar),clean_pre,1703,285,1988,256,3,64,2
+ML0073,Gray's Inn Road (north),2016 Q2 spring (Apr-Jun),clean_pre,1907,361,2268,256,2,64,2
+ML0073,Gray's Inn Road (north),2016 Q3 (Jul-Sep),clean_pre,2125,359,2484,256,4,64,2
+ML0073,Gray's Inn Road (north),2016 Q4 autumn (Oct-Dec),clean_pre,1538,297,1835,256,3,64,2
+ML0073,Gray's Inn Road (north),2017 Q1 (Jan-Mar),clean_pre,1837,322,2159,256,3,64,2
+ML0073,Gray's Inn Road (north),2017 Q2 spring (Apr-Jun),clean_pre,1762,294,2056,256,4,64,2
+ML0073,Gray's Inn Road (north),2017 Q3 (Jul-Sep),clean_pre,2077,384,2461,256,2,64,2
+ML0073,Gray's Inn Road (north),2017 Q4 autumn (Oct-Dec),clean_pre,1733,367,2100,256,4,64,2
+ML0073,Gray's Inn Road (north),2019 Q1 (Jan-Mar),primary_post,1298,234,1532,256,3,64,2
+ML0073,Gray's Inn Road (north),2019 Q2 spring (Apr-Jun),primary_post,1967,346,2313,256,3,64,2
+ML0073,Gray's Inn Road (north),2019 Q3 (Jul-Sep),primary_post,1629,270,1899,256,2,64,2
+ML0073,Gray's Inn Road (north),2019 Q4 autumn (Oct-Dec),primary_post,1125,172,1297,256,3,64,2
+ML0189,Greville Street,2014 Q1 (Jan-Mar),clean_pre,160,10,170,256,2,64,2
+ML0189,Greville Street,2014 Q2 spring (Apr-Jun),clean_pre,259,14,273,256,3,64,2
+ML0189,Greville Street,2014 Q3 (Jul-Sep),clean_pre,167,28,195,256,1,64,2
+ML0189,Greville Street,2014 Q4 autumn (Oct-Dec),clean_pre,102,16,118,256,2,64,2
+ML0189,Greville Street,2015 Q1 (Jan-Mar),clean_pre,167,10,177,256,6,64,2
+ML0189,Greville Street,2015 Q2 spring (Apr-Jun),clean_pre,143,13,156,256,4,64,2
+ML0189,Greville Street,2015 Q3 (Jul-Sep),clean_pre,187,14,201,256,3,64,2
+ML0189,Greville Street,2015 Q4 autumn (Oct-Dec),clean_pre,186,6,192,256,3,64,2
+ML0189,Greville Street,2016 Q1 (Jan-Mar),clean_pre,109,10,119,256,2,64,2
+ML0189,Greville Street,2016 Q2 spring (Apr-Jun),clean_pre,141,6,147,256,3,64,2
+ML0189,Greville Street,2016 Q3 (Jul-Sep),clean_pre,172,15,187,256,5,64,2
+ML0189,Greville Street,2016 Q4 autumn (Oct-Dec),clean_pre,132,9,141,256,3,64,2
+ML0189,Greville Street,2017 Q1 (Jan-Mar),clean_pre,136,4,140,256,3,64,2
+ML0189,Greville Street,2017 Q2 spring (Apr-Jun),clean_pre,234,19,253,256,3,64,2
+ML0189,Greville Street,2017 Q3 (Jul-Sep),clean_pre,219,25,244,256,3,64,2
+ML0189,Greville Street,2017 Q4 autumn (Oct-Dec),clean_pre,241,7,248,256,4,64,2
+ML0189,Greville Street,2019 Q1 (Jan-Mar),primary_post,283,34,317,256,3,64,2
+ML0189,Greville Street,2019 Q2 spring (Apr-Jun),primary_post,382,41,423,256,3,64,2
+ML0189,Greville Street,2019 Q3 (Jul-Sep),primary_post,531,53,584,256,3,64,2
+ML0189,Greville Street,2019 Q4 autumn (Oct-Dec),primary_post,280,24,304,256,4,64,2
+ML0190,Saffron Hill,2014 Q1 (Jan-Mar),clean_pre,87,6,93,256,3,64,2
+ML0190,Saffron Hill,2014 Q2 spring (Apr-Jun),clean_pre,105,1,106,256,2,64,2
+ML0190,Saffron Hill,2014 Q3 (Jul-Sep),clean_pre,99,3,102,256,2,64,2
+ML0190,Saffron Hill,2014 Q4 autumn (Oct-Dec),clean_pre,95,3,98,256,6,64,2
+ML0190,Saffron Hill,2015 Q1 (Jan-Mar),clean_pre,96,11,107,256,1,64,2
+ML0190,Saffron Hill,2015 Q2 spring (Apr-Jun),clean_pre,115,8,123,256,2,64,2
+ML0190,Saffron Hill,2015 Q3 (Jul-Sep),clean_pre,107,7,114,256,4,64,2
+ML0190,Saffron Hill,2015 Q4 autumn (Oct-Dec),clean_pre,143,28,171,256,4,64,2
+ML0190,Saffron Hill,2016 Q1 (Jan-Mar),clean_pre,87,2,89,256,4,64,2
+ML0190,Saffron Hill,2016 Q2 spring (Apr-Jun),clean_pre,91,2,93,256,1,64,2
+ML0190,Saffron Hill,2016 Q3 (Jul-Sep),clean_pre,122,8,130,256,4,64,2
+ML0190,Saffron Hill,2016 Q4 autumn (Oct-Dec),clean_pre,89,8,97,256,3,64,2
+ML0190,Saffron Hill,2017 Q1 (Jan-Mar),clean_pre,114,9,123,256,4,64,2
+ML0190,Saffron Hill,2017 Q2 spring (Apr-Jun),clean_pre,142,3,145,256,3,64,2
+ML0190,Saffron Hill,2017 Q3 (Jul-Sep),clean_pre,124,12,136,256,2,64,2
+ML0190,Saffron Hill,2017 Q4 autumn (Oct-Dec),clean_pre,130,7,137,256,3,64,2
+ML0190,Saffron Hill,2019 Q1 (Jan-Mar),primary_post,119,16,135,256,4,64,2
+ML0190,Saffron Hill,2019 Q2 spring (Apr-Jun),primary_post,221,42,263,256,3,64,2
+ML0190,Saffron Hill,2019 Q3 (Jul-Sep),primary_post,331,40,371,256,3,64,2
+ML0190,Saffron Hill,2019 Q4 autumn (Oct-Dec),primary_post,254,32,286,256,4,64,2
+ML0206,Warner Street,2014 Q4 autumn (Oct-Dec),clean_pre,476,81,557,256,3,64,2
+ML0206,Warner Street,2015 Q4 autumn (Oct-Dec),clean_pre,486,106,592,256,5,64,2
+ML0206,Warner Street,2016 Q2 spring (Apr-Jun),clean_pre,530,106,636,256,2,64,2
+ML0206,Warner Street,2016 Q3 (Jul-Sep),clean_pre,450,97,547,256,2,64,2
+ML0206,Warner Street,2016 Q4 autumn (Oct-Dec),clean_pre,401,85,486,256,4,64,2
+ML0206,Warner Street,2017 Q1 (Jan-Mar),clean_pre,320,66,386,256,3,64,2
+ML0206,Warner Street,2017 Q2 spring (Apr-Jun),clean_pre,738,139,877,256,3,64,2
+ML0206,Warner Street,2017 Q3 (Jul-Sep),clean_pre,476,98,574,256,4,64,2
+ML0206,Warner Street,2017 Q4 autumn (Oct-Dec),clean_pre,237,57,294,256,5,64,2
+ML0206,Warner Street,2019 Q1 (Jan-Mar),primary_post,593,89,682,256,3,64,2
+ML0206,Warner Street,2019 Q2 spring (Apr-Jun),primary_post,558,83,641,256,3,64,2
+ML0206,Warner Street,2019 Q3 (Jul-Sep),primary_post,736,105,841,256,2,64,2
+ML0206,Warner Street,2019 Q4 autumn (Oct-Dec),primary_post,736,105,841,256,2,64,2
+ML0207,Pakenham Street,2014 Q4 autumn (Oct-Dec),clean_pre,1026,160,1186,256,2,64,2
+ML0207,Pakenham Street,2015 Q4 autumn (Oct-Dec),clean_pre,1155,189,1344,256,3,64,2
+ML0207,Pakenham Street,2016 Q2 spring (Apr-Jun),clean_pre,1045,196,1241,256,2,64,2
+ML0207,Pakenham Street,2016 Q3 (Jul-Sep),clean_pre,1100,185,1285,256,3,64,2
+ML0207,Pakenham Street,2016 Q4 autumn (Oct-Dec),clean_pre,1044,177,1221,256,4,64,2
+ML0207,Pakenham Street,2017 Q1 (Jan-Mar),clean_pre,886,161,1047,256,3,64,2
+ML0207,Pakenham Street,2017 Q2 spring (Apr-Jun),clean_pre,1013,217,1230,256,3,64,2
+ML0207,Pakenham Street,2017 Q3 (Jul-Sep),clean_pre,792,141,933,256,4,64,2
+ML0207,Pakenham Street,2017 Q4 autumn (Oct-Dec),clean_pre,1047,184,1231,256,4,64,2
+ML0207,Pakenham Street,2019 Q1 (Jan-Mar),primary_post,1224,201,1425,256,4,64,2
+ML0207,Pakenham Street,2019 Q2 spring (Apr-Jun),primary_post,1091,197,1288,256,3,64,2
+ML0207,Pakenham Street,2019 Q3 (Jul-Sep),primary_post,974,140,1114,256,3,64,2
+ML0207,Pakenham Street,2019 Q4 autumn (Oct-Dec),primary_post,1243,197,1440,256,4,64,2

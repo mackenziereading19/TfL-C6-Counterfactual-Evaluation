@@ -1,0 +1,8 @@
+SiteID,Location,EvidenceClass,PreWaveN,AnnualGapPercent,PlaceboExtremeness,InterpretiveStatus
+ML0049,Farringdon Street,Primary full-history,16,-9.401725270692507,0.6,Primary
+ML0066,Farringdon Road (near station),Primary full-history,16,12.32764822124961,0.41025641025641024,Primary
+ML0189,Greville Street,SECONDARY_FULL_HISTORY,16,95.8288531207081,,Secondary: weak primary pre-fit
+ML0190,Saffron Hill,SECONDARY_FULL_HISTORY,16,99.53540447436147,,Secondary: weak primary pre-fit
+ML0206,Warner Street,SECONDARY_SHORT_HISTORY,9,29.49746951779304,0.09090909090909091,Secondary: short-history
+ML0207,Pakenham Street,SECONDARY_SHORT_HISTORY,9,4.328717135529381,0.7692307692307693,Secondary: short-history
+ML0073,Gray's Inn Road (north),Primary full-history,16,-30.047105201738677,0.1111111111111111,Primary

@@ -1,0 +1,135 @@
+SiteID,Location,Borough,FunctionalArea,RoadType,Latitude,Longitude,CleanPreWaves,Post2019Waves,MeasurementClass
+ML0001,Millbank (south of Thorney Street),Westminster,01 Central,01 A Road,51.492628,-0.12520362,16,4,TREATED_LIKE_STRICT
+ML0002,Bishopsgate,City of London,01 Central,01 A Road,51.519599,-0.07925389,16,4,TREATED_LIKE_STRICT
+ML0003,Southwark Bridge,Southwark,01 Central,01 A Road,51.508123,-0.094550618,16,4,TREATED_LIKE_STRICT
+ML0004,Southwark Bridge Road,Southwark,01 Central,01 A Road,51.500613,-0.098926959,16,4,TREATED_LIKE_STRICT
+ML0005,Tooley Street,Southwark,01 Central,01 A Road,51.5052,-0.084629047,16,4,TREATED_LIKE_STRICT
+ML0007,Albert Embankment (south of Salamanca Street),Lambeth,01 Central,01 A Road,51.4915,-0.12213838,16,4,TREATED_LIKE_STRICT
+ML0008,Strand,Westminster,01 Central,01 A Road,51.509779,-0.12311615,16,4,TREATED_LIKE_STRICT
+ML0009,Charing Cross Road,Westminster,01 Central,01 A Road,51.510077,-0.12824866,16,4,TREATED_LIKE_STRICT
+ML0010,Lambeth Palace Road,Lambeth,01 Central,01 A Road,51.499213,-0.11696597,16,4,TREATED_LIKE_STRICT
+ML0011,Whitehall (south of Horse Guards Avenue),Westminster,01 Central,01 A Road,51.504092,-0.12623169,16,4,TREATED_LIKE_STRICT
+ML0012,Westminster Bridge,Lambeth,01 Central,01 A Road,51.500776,-0.12022982,16,4,TREATED_LIKE_STRICT
+ML0013,Victoria Embankment (by Cleopatra's Needle),Westminster,01 Central,01 A Road,51.508597,-0.12058526,16,4,TREATED_LIKE_STRICT
+ML0014,Victoria Embankment (between Derby Gate and Westminster Bridge),Westminster,01 Central,01 A Road,51.502451,-0.12371985,16,4,TREATED_LIKE_STRICT
+ML0015,Millbank (north of Great Peter Street),Westminster,01 Central,01 A Road,51.497205,-0.12573618,16,4,TREATED_LIKE_STRICT
+ML0016,Lambeth Bridge,Westminster,01 Central,01 A Road,51.494517,-0.1230084,16,4,TREATED_LIKE_STRICT
+ML0018,Victoria Street,Westminster,01 Central,01 A Road,51.499444,-0.12970727,16,4,TREATED_LIKE_STRICT
+ML0019,Bridge Street,Westminster,01 Central,01 A Road,51.500932,-0.12489167,16,4,TREATED_LIKE_STRICT
+ML0020,Pall Mall,Westminster,01 Central,01 A Road,51.506291,-0.13500354,16,4,TREATED_LIKE_STRICT
+ML0021,Buckingham Palace Road,Westminster,01 Central,01 A Road,51.498808,-0.14342044,16,4,TREATED_LIKE_STRICT
+ML0022,Northumberland Avenue,Westminster,01 Central,01 A Road,51.507134,-0.1258475,16,4,TREATED_LIKE_STRICT
+ML0023,Kennington Road (north),Lambeth,01 Central,01 A Road,51.497487,-0.11193701,16,4,TREATED_LIKE_STRICT
+ML0024,Lambeth Road,Lambeth,01 Central,01 A Road,51.495773,-0.11441372,16,4,TREATED_LIKE_STRICT
+ML0025,Kennington Road (south of Brook Drive),Lambeth,01 Central,01 A Road,51.494781,-0.1108963,16,4,TREATED_LIKE_STRICT
+ML0026,Westminster Bridge Road,Lambeth,01 Central,01 A Road,51.499438,-0.1136285,16,4,TREATED_LIKE_STRICT
+ML0027,Waterloo Road,Southwark,01 Central,01 A Road,51.500187,-0.10761829,16,4,TREATED_LIKE_STRICT
+ML0028,Blackfriars Road (Southwark station),Southwark,01 Central,01 A Road,51.504202,-0.10455569,16,4,TREATED_LIKE_STRICT
+ML0029,Temple,City of London,01 Central,01 A Road,51.511025,-0.10943178,16,4,TREATED_LIKE_STRICT
+ML0030,Blackfriars Bridge,City of London,01 Central,01 A Road,51.508786,-0.10443749,16,4,TREATED_LIKE_STRICT
+ML0031,London Bridge,City of London,01 Central,01 A Road,51.509245,-0.087269532,16,4,TREATED_LIKE_STRICT
+ML0032,Borough High Street,Southwark,01 Central,01 A Road,51.503896,-0.09119671,16,4,TREATED_LIKE_STRICT
+ML0033,Bermondsey Street,Southwark,01 Central,01 A Road,51.499889,-0.081537913,16,4,TREATED_LIKE_STRICT
+ML0034,London Road,Southwark,01 Central,01 A Road,51.496702,-0.10230243,16,4,TREATED_LIKE_STRICT
+ML0035,Southwark Street,Southwark,01 Central,01 A Road,51.50672,-0.1034425,16,4,TREATED_LIKE_STRICT
+ML0036,Lambeth Road (west of St. George's Road),Southwark,01 Central,01 A Road,51.497021,-0.10924775,16,4,TREATED_LIKE_STRICT
+ML0037,Borough Road,Southwark,01 Central,01 A Road,51.498933,-0.10177755,16,4,TREATED_LIKE_STRICT
+ML0038,Minories,City of London,01 Central,01 A Road,51.510646,-0.075076507,16,4,TREATED_LIKE_STRICT
+ML0039,Gracechurch Street,City of London,01 Central,01 A Road,51.511339,-0.08555331,16,4,TREATED_LIKE_STRICT
+ML0040,Blackfriars Road,Southwark,01 Central,01 A Road,51.499547,-0.10473443,16,4,TREATED_LIKE_STRICT
+ML0041,Newgate Street,City of London,01 Central,01 A Road,51.516086,-0.10154009,16,4,TREATED_LIKE_STRICT
+ML0042,High Holborn,Camden,01 Central,01 A Road,51.518202,-0.11449649,16,4,TREATED_LIKE_STRICT
+ML0043,Holborn,City of London,01 Central,01 A Road,51.517867,-0.10935026,16,4,TREATED_LIKE_STRICT
+ML0044,New Bridge Street,City of London,01 Central,01 A Road,51.512956,-0.10424999,16,4,TREATED_LIKE_STRICT
+ML0045,Strand (east),Westminster,01 Central,01 A Road,51.513665,-0.11198874,16,4,TREATED_LIKE_STRICT
+ML0048,Moorgate,City of London,01 Central,01 A Road,51.518986,-0.087913677,16,4,TREATED_LIKE_STRICT
+ML0051,Strand (west),Westminster,01 Central,01 A Road,51.512563,-0.11555083,16,4,TREATED_LIKE_STRICT
+ML0053,City Road,Islington,01 Central,01 A Road,51.521884,-0.087013848,16,4,TREATED_LIKE_STRICT
+ML0054,Kingsway,Camden,01 Central,01 A Road,51.516042,-0.11944284,16,4,TREATED_LIKE_STRICT
+ML0055,Aldwych,Westminster,01 Central,01 A Road,51.512806,-0.11839434,16,4,TREATED_LIKE_STRICT
+ML0057,Southampton Row,Camden,01 Central,01 A Road,51.521073,-0.12361763,16,4,TREATED_LIKE_STRICT
+ML0061,Oxford Street (east),Westminster,01 Central,01 A Road,51.515998,-0.13525565,16,4,TREATED_LIKE_STRICT
+ML0062,Charing Cross Road,Camden,01 Central,01 A Road,51.514979,-0.12997903,16,4,TREATED_LIKE_STRICT
+ML0063,Regent Street,Westminster,01 Central,01 A Road,51.514889,-0.14185867,16,4,TREATED_LIKE_STRICT
+ML0064,Wigmore Street,Westminster,01 Central,01 A Road,51.515591,-0.15331705,16,4,TREATED_LIKE_STRICT
+ML0065,Mortimer Street,Westminster,01 Central,01 A Road,51.519006,-0.13668948,16,4,TREATED_LIKE_STRICT
+ML0067,Fetter Lane,City of London,01 Central,01 A Road,51.515805,-0.10916181,16,4,TREATED_LIKE_STRICT
+ML0068,Rosebery Avenue (north),Islington,01 Central,01 A Road,51.528376,-0.10688217,16,4,TREATED_LIKE_STRICT
+ML0069,Goswell Road (south),Islington,01 Central,01 A Road,51.521693,-0.097371684,16,4,TREATED_LIKE_STRICT
+ML0070,Portland Place,Westminster,01 Central,01 A Road,51.519294,-0.14463423,16,4,TREATED_LIKE_STRICT
+ML0071,Shaftesbury Avenue,Westminster,01 Central,01 A Road,51.512102,-0.13172536,16,4,TREATED_LIKE_STRICT
+ML0072,Tavistock Square (A4200),Camden,01 Central,01 A Road,51.524987,-0.12825719,16,4,TREATED_LIKE_STRICT
+ML0074,Oxford Street (west),Westminster,01 Central,01 A Road,51.514273,-0.15011318,16,4,TREATED_LIKE_STRICT
+ML0076,Baker Street,Westminster,01 Central,01 A Road,51.5186,-0.15593396,16,4,TREATED_LIKE_STRICT
+ML0077,Piccadilly,Westminster,01 Central,01 A Road,51.506548,-0.14326434,16,4,TREATED_LIKE_STRICT
+ML0078,York Road,Lambeth,01 Central,01 A Road,51.502966,-0.11600439,16,4,TREATED_LIKE_STRICT
+ML0079,Stamford Street,Lambeth,01 Central,01 A Road,51.506043,-0.11050262,16,4,TREATED_LIKE_STRICT
+ML0080,Great Dover Street,Southwark,01 Central,01 A Road,51.498238,-0.090554252,16,4,TREATED_LIKE_STRICT
+ML0081,Long Lane,Southwark,01 Central,01 A Road,51.498895,-0.085095111,16,4,TREATED_LIKE_STRICT
+ML0082,Borough High Street,Southwark,01 Central,01 A Road,51.500792,-0.093876653,16,4,TREATED_LIKE_STRICT
+ML0084,Newington Causeway,Southwark,01 Central,01 A Road,51.497563,-0.098808966,16,4,TREATED_LIKE_STRICT
+ML0085,Upper Thames Street (west of Southwark Bridge),City of London,01 Central,01 A Road,51.511097,-0.094945341,16,4,TREATED_LIKE_STRICT
+ML0086,Lower Thames Street,City of London,01 Central,01 A Road,51.50919,-0.083337679,16,4,TREATED_LIKE_STRICT
+ML0089,Goswell Road (north),Islington,01 Central,01 A Road,51.524476,-0.099288296,16,4,TREATED_LIKE_STRICT
+ML0090,London Wall (west),City of London,01 Central,01 A Road,51.51752,-0.091765821,16,4,TREATED_LIKE_STRICT
+ML0091,London Wall (east),City of London,01 Central,01 A Road,51.516587,-0.084742345,16,4,TREATED_LIKE_STRICT
+ML0094,Bevis Marks,City of London,01 Central,01 A Road,51.514996,-0.079274615,16,4,TREATED_LIKE_STRICT
+ML0096,Crucifix Lane (Druid Street),Southwark,01 Central,01 A Road,51.502052,-0.080712247,16,4,TREATED_LIKE_STRICT
+ML0097,Marshalsea Road,Southwark,01 Central,01 A Road,51.502011,-0.095338656,16,4,TREATED_LIKE_STRICT
+ML0105,Horseferry Road (east of Tufton Street),Westminster,01 Central,02 B Road,51.494853,-0.12767666,16,4,TREATED_LIKE_STRICT
+ML0106,The Cut,Lambeth,01 Central,02 B Road,51.503103,-0.10722371,16,4,TREATED_LIKE_STRICT
+ML0108,St. John Street,Islington,01 Central,02 B Road,51.523304,-0.10240758,16,4,TREATED_LIKE_STRICT
+ML0110,Great Queen Street,Camden,01 Central,02 B Road,51.515353,-0.12133047,16,4,TREATED_LIKE_STRICT
+ML0113,Great Smith Street (north of Little Smith Street),Westminster,01 Central,02 B Road,51.497652,-0.12955012,16,4,TREATED_LIKE_STRICT
+ML0116,Buckingham Gate,Westminster,01 Central,02 B Road,51.498143,-0.13608534,16,4,TREATED_LIKE_STRICT
+ML0117,Thayer Street,Westminster,01 Central,02 B Road,51.517549,-0.1514506,16,4,TREATED_LIKE_STRICT
+ML0118,Eastcheap,City of London,01 Central,03 Minor Road,51.510716,-0.084830051,16,4,TREATED_LIKE_STRICT
+ML0119,Grosvenor Street,Westminster,01 Central,03 Minor Road,51.511825,-0.14658062,16,4,TREATED_LIKE_STRICT
+ML0120,Seymour Place,Westminster,01 Central,03 Minor Road,51.520087,-0.16358547,16,4,TREATED_LIKE_STRICT
+ML0122,Wimpole Street,Westminster,01 Central,03 Minor Road,51.518201,-0.14829646,16,4,TREATED_LIKE_STRICT
+ML0123,George Street (east),Westminster,01 Central,03 Minor Road,51.517013,-0.15795824,16,4,TREATED_LIKE_STRICT
+ML0124,Montague Street,Camden,01 Central,03 Minor Road,51.520001,-0.12573735,16,4,TREATED_LIKE_STRICT
+ML0127,Mabledon Place,Camden,01 Central,03 Minor Road,51.528089,-0.12766863,16,4,TREATED_LIKE_STRICT
+ML0128,Claremont Square,Islington,01 Central,03 Minor Road,51.530878,-0.11094506,16,4,TREATED_LIKE_STRICT
+ML0130,Cannon Street,City of London,01 Central,03 Minor Road,51.512992,-0.097056881,16,4,TREATED_LIKE_STRICT
+ML0131,Central Street,Islington,01 Central,03 Minor Road,51.527414,-0.096916949,16,4,TREATED_LIKE_STRICT
+ML0133,Prince's Street,City of London,01 Central,03 Minor Road,51.514264,-0.089552642,16,4,TREATED_LIKE_STRICT
+ML0134,Paul Street,Islington,01 Central,03 Minor Road,51.522455,-0.084510545,16,4,TREATED_LIKE_STRICT
+ML0135,Fleet Street,City of London,01 Central,03 Minor Road,51.514191,-0.10608676,16,4,TREATED_LIKE_STRICT
+ML0136,Golden Lane,Islington,01 Central,03 Minor Road,51.52266,-0.094852013,16,4,TREATED_LIKE_STRICT
+ML0139,South Audley Street,Westminster,01 Central,03 Minor Road,51.507966,-0.15108914,16,4,TREATED_LIKE_STRICT
+ML0140,Old Broad Street,City of London,01 Central,03 Minor Road,51.514999,-0.085010706,16,4,TREATED_LIKE_STRICT
+ML0143,Snow Hill (West Smithfield),City of London,01 Central,03 Minor Road,51.517743,-0.10501692,16,4,TREATED_LIKE_STRICT
+ML0145,Churchyard Row,Southwark,01 Central,04 Local Street,51.492621,-0.10238549,16,4,TREATED_LIKE_STRICT
+ML0146,Black Prince Road (east of Gibson Street),Lambeth,01 Central,04 Local Street,51.490894,-0.11687664,16,4,TREATED_LIKE_STRICT
+ML0149,Petty France,Westminster,01 Central,04 Local Street,51.499422,-0.13624925,16,4,TREATED_LIKE_STRICT
+ML0150,Birdcage Walk,Westminster,01 Central,04 Local Street,51.500989,-0.13353424,16,4,TREATED_LIKE_STRICT
+ML0152,Garrick Street,Westminster,01 Central,04 Local Street,51.511661,-0.1266417,16,4,TREATED_LIKE_STRICT
+ML0155,Brook Street,Westminster,01 Central,04 Local Street,51.512989,-0.14670342,16,4,TREATED_LIKE_STRICT
+ML0158,Sumner Steet,Southwark,01 Central,04 Local Street,51.50668,-0.098746488,16,4,TREATED_LIKE_STRICT
+ML0164,Carey Street,Camden,01 Central,04 Local Street,51.515003,-0.11297113,16,4,TREATED_LIKE_STRICT
+ML0168,Old Compton Street,Westminster,01 Central,04 Local Street,51.513123,-0.131453,16,4,TREATED_LIKE_STRICT
+ML0170,Fitzroy Street,Camden,01 Central,04 Local Street,51.521891,-0.13830148,16,4,TREATED_LIKE_STRICT
+ML0171,Emery Hill Street,Westminster,01 Central,04 Local Street,51.495405,-0.13753682,16,4,TREATED_LIKE_STRICT
+ML0173,Brushfield Street,Tower Hamlets,01 Central,04 Local Street,51.519072,-0.075600515,16,4,TREATED_LIKE_STRICT
+ML0174,Trinity Street (east),Southwark,01 Central,04 Local Street,51.498205,-0.091290407,16,4,TREATED_LIKE_STRICT
+ML0176,Turnmill Street,Islington,01 Central,04 Local Street,51.521896,-0.10604095,16,4,TREATED_LIKE_STRICT
+ML0178,Roupell Street,Lambeth,01 Central,04 Local Street,51.504652,-0.10847078,16,4,TREATED_LIKE_STRICT
+ML0179,Lambeth Walk,Lambeth,01 Central,04 Local Street,51.495767,-0.11290129,16,4,TREATED_LIKE_STRICT
+ML0180,Temple Place,Westminster,01 Central,04 Local Street,51.510956,-0.11518478,16,4,TREATED_LIKE_STRICT
+ML0183,Stanhope Gate,Westminster,01 Central,04 Local Street,51.50669,-0.1511264,16,4,TREATED_LIKE_STRICT
+ML0184,Park Street,Westminster,01 Central,04 Local Street,51.510076,-0.15428944,16,4,TREATED_LIKE_STRICT
+ML0185,Marlborough Road,Westminster,01 Central,04 Local Street,51.505124,-0.13737113,16,4,TREATED_LIKE_STRICT
+ML0186,Carlisle Place,Westminster,01 Central,04 Local Street,51.496237,-0.14179609,16,4,TREATED_LIKE_STRICT
+ML0187,Threadneedle Street,City of London,01 Central,04 Local Street,51.514261,-0.084969598,16,4,TREATED_LIKE_STRICT
+ML0191,Arundel Street,Westminster,01 Central,04 Local Street,51.512199,-0.11421111,16,4,TREATED_LIKE_STRICT
+ML0192,Great Ormond Street,Camden,01 Central,04 Local Street,51.52171,-0.12075172,16,4,TREATED_LIKE_STRICT
+ML0194,Montagu Place,Westminster,01 Central,04 Local Street,51.519024,-0.15885727,16,4,TREATED_LIKE_STRICT
+ML0195,Princeton Street,Camden,01 Central,04 Local Street,51.519566,-0.11769772,16,4,TREATED_LIKE_STRICT
+ML0196,Eagle Street,Camden,01 Central,04 Local Street,51.518687,-0.11782046,16,4,TREATED_LIKE_STRICT
+ML0198,Hastings Street,Camden,01 Central,04 Local Street,51.52774,-0.12664496,16,4,TREATED_LIKE_STRICT
+ML0200,Duke Street,Westminster,01 Central,04 Local Street,51.513641,-0.1511332,16,4,TREATED_LIKE_STRICT
+ML0201,Temple Avenue,City of London,01 Central,04 Local Street,51.511389,-0.1080332,16,4,TREATED_LIKE_STRICT
+ML0202,Trinity Square,City of London,01 Central,04 Local Street,51.509728,-0.078328859,16,4,TREATED_LIKE_STRICT
+ML0203,Sullivan Row,Lambeth,01 Central,04 Local Street,51.493881,-0.10695745,16,4,TREATED_LIKE_STRICT
+ML0204,Poland Street,Westminster,01 Central,04 Local Street,51.515251,-0.13749129,16,4,TREATED_LIKE_STRICT

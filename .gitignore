@@ -1,0 +1,13 @@
+.DS_Store
+.venv/
+__pycache__/
+*.pyc
+
+01_Source/raw/counts/
+01_Source/raw/1_Monitoring_locations.csv
+01_Source/raw/2_Availability_matrix.csv
+
+04_QA/analytical_reproduction/
+04_QA/publication_reproduction/
+
+*.bak.*

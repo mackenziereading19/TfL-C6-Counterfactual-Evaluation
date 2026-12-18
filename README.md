@@ -31,6 +31,13 @@ Supplementary analysis finds:
 
 The preferred interpretation is therefore **spatial heterogeneity and counterfactual sensitivity**, not a common route-wide effect.
 
+## Explore the evidence
+
+- [Full analytical report](05_Output/REPORT.md)
+- [Reproduction pipeline](00_Control/REPRODUCTION_PIPELINE.md)
+- [Reproducibility manifest](05_Output/REPRODUCIBILITY_MANIFEST.md)
+- [Frozen analytical release (v1.0.0)](https://github.com/mackenziereading19/TfL-C6-Counterfactual-Evaluation/releases/tag/v1.0.0)
+
 ## Design
 
 Cycleway 6 section b formally opened on 20 September 2018.

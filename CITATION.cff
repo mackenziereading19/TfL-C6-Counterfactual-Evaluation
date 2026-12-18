@@ -1,0 +1,23 @@
+{
+  "cff-version": "1.2.0",
+  "message": "If you reference this work, please cite the frozen analytical release.",
+  "title": "TfL Cycleway 6 Section B — Counterfactual Evaluation",
+  "authors": [
+    {
+      "family-names": "Reading",
+      "given-names": "Mackenzie"
+    }
+  ],
+  "version": "1.0.0",
+  "date-released": "2026-09-15",
+  "url": "https://github.com/mackenziereading19/TfL-C6-Counterfactual-Evaluation/releases/tag/v1.0.0",
+  "keywords": [
+    "transport evaluation",
+    "counterfactual analysis",
+    "cycling infrastructure",
+    "reproducibility",
+    "spatial analysis"
+  ],
+  "type": "software",
+  "repository-code": "https://github.com/mackenziereading19/TfL-C6-Counterfactual-Evaluation"
+}
